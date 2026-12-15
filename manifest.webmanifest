@@ -1,0 +1,11 @@
+{
+  "name": "nodegram",
+  "short_name": "nodegram",
+  "icons": [
+    { "src": "icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ],
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#12141a",
+  "theme_color": "#12141a"
+}
